@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Football IQ: Head-to-Head</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom styles to approximate daisyUI/component library styles used in App.tsx */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+        border: 1px solid transparent;
+      }
+      .btn-primary {
+        background-color: #8b5cf6; /* Tailwind violet-500 */
+        color: white;
+        border-color: #8b5cf6;
+      }
+      .btn-primary:hover {
+        background-color: #7c3aed; /* Tailwind violet-600 */
+        border-color: #7c3aed;
+      }
+      .btn-primary:disabled {
+        background-color: #a78bfa; /* Tailwind violet-400 */
+        border-color: #a78bfa;
+        cursor: not-allowed;
+        opacity: 0.6;
+      }
+      .btn-secondary {
+        background-color: #ec4899; /* Tailwind pink-500 */
+        color: white;
+        border-color: #ec4899;
+      }
+      .btn-secondary:hover {
+        background-color: #db2777; /* Tailwind pink-600 */
+        border-color: #db2777;
+      }
+      .btn-circle {
+        border-radius: 9999px;
+        padding: 0;
+      }
+      .btn-lg {
+          padding: 1rem 2rem;
+          font-size: 1.125rem;
+      }
+      .btn-lg.btn-circle {
+        width: 4.5rem;
+        height: 4.5rem;
+      }
+      .btn-ghost {
+        background-color: transparent;
+        border-color: transparent;
+        color: currentColor;
+      }
+      .btn-ghost:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+      .btn-circle.btn-ghost {
+          width: 3rem;
+          height: 3rem;
+      }
+      .input {
+        padding: 0.5rem 0.75rem;
+        border-radius: 0.5rem;
+        width: 100%;
+      }
+      .input-bordered {
+        border-width: 1px;
+        border-color: #4b5563; /* Tailwind gray-600 */
+      }
+      .input:focus {
+        outline: 2px solid transparent;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://aistudiocdn.com/react@^19.1.1",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+          "react/": "https://aistudiocdn.com/react@^19.1.1/",
+          "@google/genai": "https://aistudiocdn.com/@google/genai@^1.17.0"
+        }
+      }
+    </script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
